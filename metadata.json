@@ -1,0 +1,6 @@
+{
+  "name": "DinheiroGest",
+  "description": "App para registro de despesas diárias, orçamento pessoal, relatórios mensais, suporte offline e biometria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
